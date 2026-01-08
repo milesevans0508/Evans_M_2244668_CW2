@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Robot Juice | Bike Oil</title>
+  <meta name="description" content="Robot Juice Bike Oil product page with reviews.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Damion&family=Iceberg&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="grid.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="page">
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header">
+      <div class="brand">
+        <a class="brand__link" href="index.html">
+          <span class="brand__name" aria-hidden="true">
+            <span class="brand__robot">Robot</span>
+            <span class="brand__juice">Juice</span>
+          </span>
+          <span class="brand__tagline">fictitious cycle lubricants</span>
+        </a>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="product.html" aria-current="page">Products</a></li>
+          <li><button type="button" class="nav-button">Protect</button></li>
+          <li><button type="button" class="nav-button">Stockists</button></li>
+          <li><button type="button" class="nav-button">Events</button></li>
+          <li><a href="reviews.html">Reviews</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ================= MAIN ================= -->
+    <main id="main-content" class="site-main">
+
+      <!-- ===== PRODUCT TOP ===== -->
+      <section class="product-top" aria-labelledby="product-title">
+        <h1 id="product-title" class="visually-hidden">Bike Oil</h1>
+
+        <div class="product-top__grid">
+
+          <!-- Thumbnails -->
+          <aside class="product-thumbs" aria-label="Product thumbnails">
+            <ul class="product-thumbs__list">
+              <li>
+                <button type="button" class="thumb">
+                  <img src="images/prod-thumb1.jpg" alt="Bike chain close-up" width="70" height="70">
+                </button>
+              </li>
+              <li>
+                <button type="button" class="thumb">
+                  <img src="images/prod-thumb2.jpg" alt="Robot Juice bike oil bottle" width="70" height="70">
+                </button>
+              </li>
+              <li>
+                <button type="button" class="thumb">
+                  <img src="images/prod-thumb3.jpg" alt="Product review notes" width="70" height="70">
+                </button>
+              </li>
+            </ul>
+          </aside>
+
+          <!-- Main image -->
+          <section class="product-hero" aria-label="Product image">
+            <div class="product-hero__media">
+              <img
+                src="images/robotjuicebikeoil.jpg"
+                alt="Bike chain lubricated with Robot Juice bike oil"
+                class="product-hero__image"
+                width="700"
+                height="360"
+              >
+            </div>
+          </section>
+
+          <!-- Buy panel -->
+          <section class="product-buy" aria-labelledby="buy-title">
+            <h2 id="buy-title" class="product-buy__name">Bike Oil</h2>
+            <p class="product-buy__price">£99.99</p>
+
+            <form class="product-buy__form" action="#" method="post">
+              <div class="product-buy__row">
+                <label for="size">Size</label>
+                <select id="size" name="size">
+                  <option>100ml</option>
+                  <option>250ml</option>
+                  <option>500ml</option>
+                </select>
+              </div>
+
+              <div class="product-buy__row">
+                <label for="qty">Qty</label>
+                <select id="qty" name="qty">
+                  <option>1</option>
+                  <option>2</option>
+                  <option>3</option>
+                  <option>4</option>
+                </select>
+              </div>
+
+              <button type="submit" class="button button--buy">BUY NOW</button>
+
+              <nav class="product-buy__links" aria-label="Product actions">
+                <a href="stockists.html">FIND NEAREST STOCKIST</a>
+                <span aria-hidden="true">•</span>
+                <button type="button" class="nav-button">SHARE</button>
+              </nav>
+
+              <p class="product-buy__desc">
+                Robot Juice bike oil stops rust and corrosion, breaks down existing corrosion,
+                and protects metal surfaces at the point of contact.
+              </p>
+            </form>
+          </section>
+
+        </div>
+      </section>
+
+      <hr class="divider" aria-hidden="true">
+
+      <!-- ===== SIMILAR PRODUCTS ===== -->
+      <section class="similar" aria-labelledby="similar-title">
+        <h2 id="similar-title" class="section-title">Similar Products</h2>
+
+        <div class="similar__grid">
+          <a class="sim-card" href="product.html"><img src="images/simprod.jpg" alt="Similar product one"></a>
+          <a class="sim-card" href="product.html"><img src="images/simprod.jpg" alt="Similar product two"></a>
+          <a class="sim-card" href="product.html"><img src="images/simprod.jpg" alt="Similar product three"></a>
+          <a class="sim-card" href="product.html"><img src="images/simprod.jpg" alt="Similar product four"></a>
+          <a class="sim-card" href="product.html"><img src="images/simprod.jpg" alt="Similar product five"></a>
+          <a class="sim-card" href="product.html"><img src="images/simprod.jpg" alt="Similar product six"></a>
+        </div>
+      </section>
+
+      <hr class="divider" aria-hidden="true">
+
+      <!-- ===== PRODUCT REVIEWS (JS INJECTS CONTENT HERE) ===== -->
+      <section class="product-reviews" aria-labelledby="reviews-title">
+        <div class="product-reviews__header">
+          <h2 id="reviews-title" class="section-title">Product Reviews</h2>
+          <span class="rating">
+            <span class="visually-hidden">Rating: 5 out of 5</span>
+            <span aria-hidden="true">★★★★★</span>
+          </span>
+        </div>
+
+        <p id="reviews-status" role="status" aria-live="polite">
+          Loading reviews…
+        </p>
+
+        <ul id="reviews-list" class="reviews-list"></ul>
+
+        <div class="reviews-actions">
+          <a href="reviews.html" class="button">READ ALL REVIEWS</a>
+        </div>
+      </section>
+
+      <hr class="divider" aria-hidden="true">
+
+      <!-- ===== LOWER STRIP ===== -->
+      <section class="lower-strip" aria-label="Additional information">
+        <div class="lower-grid">
+
+          <section class="lower-card" aria-labelledby="mag-title">
+            <h2 id="mag-title" class="visually-hidden">Magazine cover</h2>
+            <img src="images/cyclemagazine.jpg" alt="Cycling magazine cover" class="lower-card__image" width="260" height="260">
+          </section>
+
+          <section class="lower-card" aria-labelledby="latest-reviews-title">
+            <h2 id="latest-reviews-title" class="lower-card__title">Latest Reviews</h2>
+            <p>
+              Cycling magazine awarded Robot Juice a 5-star rating in its latest lubricant review.
+            </p>
+          </section>
+
+          <section class="lower-card" aria-labelledby="links-title">
+            <h2 id="links-title" class="lower-card__title">Links</h2>
+            <ul class="link-list">
+              <li><a href="https://www.edgehill.ac.uk/">Edge Hill University</a></li>
+              <li><a href="https://twitter.com/walsh_d">Dave Walsh on Twitter</a></li>
+              <li><a href="https://www.edgehill.ac.uk/course/cis/">CIS Web Design module</a></li>
+            </ul>
+          </section>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>Robot Juice Fictitious Products Not Ltd., Unit 94, Privet Drive, Little Whinging, Surrey DN18 5RP</p>
+
+        <p class="footer__nav">
+          <a href="contact.html">Contact Us</a> |
+          <a href="privacy.html">Privacy</a> |
+          <a href="terms.html">Terms &amp; Conditions</a> |
+          <a href="accessibility.html">Accessibility</a>
+        </p>
+
+        <p>Telephone: +44 (0)1695 657648</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="reviews.js" defer></script>
+</body>
+</html>
